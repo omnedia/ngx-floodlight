@@ -6,7 +6,7 @@
 
 This library is part of the NGXUI ecosystem. View all available components at [https://ngxui.com](https://ngxui.com)
 
-`@omnedia/ngx-floodlight` is an Angular standalone component rendering **dynamic animated floodlight/spotlight gradients** (CSS-only, no WebGL). Animates in/out with IntersectionObserver, supports signals, and fully standalone for Angular 20.
+`@omnedia/ngx-floodlight` is an Angular standalone component rendering **dynamic animated floodlight/spotlight gradients** (CSS-only, no WebGL). Animates in/out with IntersectionObserver, supports signals, and fully standalone for Angular 22.
 
 ## Features
 
@@ -14,7 +14,7 @@ This library is part of the NGXUI ecosystem. View all available components at [h
 * Customizable gradients, duration, animation, and class via @Input
 * Animation only plays when in viewport (IntersectionObserver)
 * Optionally only animate once on first view
-* Built for Angular 20 standalone with signals, zone- and SSR-safe
+* Built for Angular 22 standalone with signals, zone- and SSR-safe
 * Style and gradients fully controlled via signals (@Input setters)
 * No runtime dependencies or external CSS required
 * Resource-safe: auto-cleans IntersectionObserver
@@ -90,7 +90,7 @@ Use it in your template:
 * Animation auto-plays when in view, auto-pauses when scrolled out
 * SSR-safe: DOM access is always guarded
 * All inputs/signals update instantly
-* Designed for Angular 20 standalone, zoneless, signals, and no memory leaks
+* Designed for Angular 22 standalone, zoneless, signals, and no memory leaks
 
 ## Contributing
 
